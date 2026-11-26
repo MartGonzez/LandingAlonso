@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Propuestas Web | Sinergia Asesores</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="pt-14">
+
+  <!-- BARRA SUPERIOR SELECTORA DE DISEÑOS -->
+  <div class="fixed top-0 left-0 right-0 h-14 bg-neutral-900 text-white border-b border-neutral-700 z-[9999] px-3 flex items-center justify-between shadow-lg">
+    <div class="hidden sm:flex items-center gap-2 text-xs text-neutral-400">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+      <span>Muestra interactiva • Sinergia Asesores</span>
+    </div>
+
+    <div class="flex items-center gap-1.5 mx-auto sm:mx-0 bg-neutral-800 p-1 rounded-xl">
+      <button onclick="cambiarVista(1)" id="tab-1" class="px-3 py-1.5 rounded-lg text-xs font-bold transition bg-blue-600 text-white">
+        1. Clásico Salud
+      </button>
+      <button onclick="cambiarVista(2)" id="tab-2" class="px-3 py-1.5 rounded-lg text-xs font-bold transition text-neutral-300 hover:text-white">
+        2. Moderno Oscuro
+      </button>
+      <button onclick="cambiarVista(3)" id="tab-3" class="px-3 py-1.5 rounded-lg text-xs font-bold transition text-neutral-300 hover:text-white">
+        3. Cercano / Tierra
+      </button>
+    </div>
+
+    <div class="hidden md:block text-[11px] text-neutral-400">
+      Elige una pestaña para probar
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- OPCIÓN 1: CLÁSICO CLÍNICO Y CONFIANZA                     -->
+  <!-- ========================================================= -->
+  <div id="vista-1" class="bg-slate-50 text-slate-800 font-sans min-h-screen">
+    <header class="bg-white border-b border-slate-200 sticky top-14 z-40">
+      <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 bg-blue-700 rounded-lg flex items-center justify-center text-white font-bold text-lg">SA</div>
+          <div class="leading-none">
+            <span class="font-bold text-xl text-blue-950 block">Sinergia</span>
+            <span class="text-[11px] font-semibold tracking-widest uppercase text-teal-600">Asesores</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <a href="https://instagram.com" target="_blank" class="text-slate-500 hover:text-pink-600 text-sm font-medium">Instagram</a>
+          <a href="https://facebook.com" target="_blank" class="text-slate-500 hover:text-blue-600 text-sm font-medium">Facebook</a>
+          <a href="#encuesta-1" class="bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold px-4 py-2 rounded-lg transition">Evaluar mi Plan</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="max-w-5xl mx-auto px-4 pt-12 pb-10 text-center">
+      <span class="inline-block bg-teal-100 text-teal-800 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide mb-3">Asesoría 100% Gratuita en Chile</span>
+      <h1 class="text-3xl md:text-5xl font-extrabold text-blue-950 leading-tight mb-4">
+        Mejora tu cobertura de Isapre o paga menos por el mismo plan
+      </h1>
+      <p class="text-slate-600 text-base md:text-lg max-w-2xl mx-auto mb-8">
+        En <strong>Sinergia Asesores</strong> comparamos todas las Isapres del mercado según tu renta, cargas y clínicas preferidas para que tomes la mejor decisión sin letra chica.
+      </p>
+
+      <div class="max-w-3xl mx-auto bg-slate-900 rounded-2xl aspect-video flex flex-col items-center justify-center text-white shadow-xl border-4 border-white">
+        <div class="w-16 h-16 bg-teal-500 rounded-full flex items-center justify-center mb-3 cursor-pointer hover:scale-105 transition">
+          <svg class="w-8 h-8 text-white ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        </div>
+        <p class="font-semibold text-lg">Video de Presentación (1 min)</p>
+        <p class="text-slate-400 text-sm">Conoce quiénes somos y cómo te ayudamos</p>
+      </div>
+    </section>
+
+    <section class="max-w-5xl mx-auto px-4 py-12">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-blue-950">Elige con quién quieres asesorarte</h2>
+        <p class="text-slate-600 mt-1">Atención directa por WhatsApp Business, sin bots ni esperas eternas.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-white rounded-2xl p-6 shadow-md border border-slate-200 flex flex-col items-center text-center">
+          <div class="w-24 h-24 rounded-full bg-blue-100 text-blue-800 flex items-center justify-center text-2xl font-bold mb-4 border-2 border-blue-600">AL</div>
+          <h3 class="text-xl font-bold text-slate-900">Alonso</h3>
+          <p class="text-teal-600 font-medium text-sm mb-3">Asesor Especialista en Planes Familiares y Cargas</p>
+          <p class="text-slate-600 text-sm mb-6">Te ayudo a optimizar el costo mensual de tu plan actual manteniendo tus clínicas de preferencia.</p>
+          <div class="w-full flex flex-col sm:flex-row gap-3 mt-auto">
+            <button onclick="setForm(1, 'Alonso', '56900000001', 'encuesta-1')" class="flex-1 bg-blue-700 hover:bg-blue-800 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition">
+              Cotizar con Alonso
+            </button>
+            <a href="https://wa.me/56900000001?text=Hola%20Alonso,%20vengo%20de%20Sinergia%20Asesores%20y%20busco%20asesoría" target="_blank" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition flex items-center justify-center">
+              WhatsApp Directo
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-md border border-slate-200 flex flex-col items-center text-center">
+          <div class="w-24 h-24 rounded-full bg-teal-100 text-teal-800 flex items-center justify-center text-2xl font-bold mb-4 border-2 border-teal-600">CO</div>
+          <h3 class="text-xl font-bold text-slate-900">Nombre Colega</h3>
+          <p class="text-teal-600 font-medium text-sm mb-3">Asesor Especialista en Cambio Fonasa a Isapre</p>
+          <p class="text-slate-600 text-sm mb-6">Evaluamos tu 7% legal para darte la mayor cobertura hospitalaria y ambulatoria al mejor precio.</p>
+          <div class="w-full flex flex-col sm:flex-row gap-3 mt-auto">
+            <button onclick="setForm(1, 'Colega', '56900000002', 'encuesta-1')" class="flex-1 bg-blue-700 hover:bg-blue-800 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition">
+              Cotizar con Colega
+            </button>
+            <a href="https://wa.me/56900000002?text=Hola,%20vengo%20de%20Sinergia%20Asesores%20y%20busco%20asesoría" target="_blank" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition flex items-center justify-center">
+              WhatsApp Directo
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="encuesta-1" class="max-w-3xl mx-auto px-4 py-12">
+      <div class="bg-white rounded-2xl shadow-lg border border-slate-200 p-6 md:p-8">
+        <h2 class="text-2xl font-bold text-blue-950 mb-2">Evaluación Rápida de Perfil</h2>
+        <p class="text-slate-600 text-sm mb-6">Completa estos datos para preparar tu comparativa antes de hablar por WhatsApp.</p>
+
+        <form onsubmit="enviarForm1(event)" class="space-y-4">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-semibold text-slate-700 mb-1">¿Con quién quieres asesorarte?</label>
+              <select id="asesor-1" class="w-full border border-slate-300 rounded-xl p-3 text-sm bg-slate-50 font-medium">
+                <option value="56900000001|Alonso">Alonso</option>
+                <option value="56900000002|Colega">Nombre Colega</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-slate-700 mb-1">Tu Nombre</label>
+              <input type="text" id="nombre-1" required placeholder="Ej: Camila Soto" class="w-full border border-slate-300 rounded-xl p-3 text-sm">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-semibold text-slate-700 mb-1">Previsión Actual</label>
+              <select id="prevision-1" class="w-full border border-slate-300 rounded-xl p-3 text-sm">
+                <option>Fonasa</option>
+                <option>Colmena</option>
+                <option>Consalud</option>
+                <option>CruzBlanca</option>
+                <option>Banmédica</option>
+                <option>Vida Tres</option>
+                <option>Nueva Masvida</option>
+                <option>Esencial</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-slate-700 mb-1">Renta Imponible Aproximada</label>
+              <select id="renta-1" class="w-full border border-slate-300 rounded-xl p-3 text-sm">
+                <option>Menos de $900.000</option>
+                <option>$900.000 - $1.500.000</option>
+                <option>$1.500.000 - $2.500.000</option>
+                <option>Más de $2.500.000</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-semibold text-slate-700 mb-1">¿Tienes cargas familiares?</label>
+              <select id="cargas-1" class="w-full border border-slate-300 rounded-xl p-3 text-sm">
+                <option>Solo yo (0 cargas)</option>
+                <option>1 carga</option>
+                <option>2 cargas</option>
+                <option>3 o más cargas</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-slate-700 mb-1">¿Qué buscas principalmente?</label>
+              <select id="objetivo-1" class="w-full border border-slate-300 rounded-xl p-3 text-sm">
+                <option>Bajar el valor mensual de mi plan</option>
+                <option>Mejorar cobertura en clínicas</option>
+                <option>Pasarme de Fonasa a Isapre</option>
+                <option>Cobertura de maternidad / parto</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl text-base shadow-md transition mt-2">
+            Enviar datos y abrir WhatsApp Business →
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="bg-blue-950 text-slate-300 py-8 text-center text-sm">
+      <p class="font-semibold text-white mb-2">Sinergia Asesores</p>
+      <div class="flex justify-center gap-6 mb-4">
+        <a href="https://instagram.com" target="_blank" class="hover:text-white">Instagram</a>
+        <a href="https://facebook.com" target="_blank" class="hover:text-white">Facebook</a>
+      </div>
+      <p class="text-xs text-slate-400">© 2026 Sinergia Asesores. Todos los derechos reservados.</p>
+    </footer>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- OPCIÓN 2: MODERNO FINTECH / ALTO CONTRASTE                -->
+  <!-- ========================================================= -->
+  <div id="vista-2" class="hidden bg-slate-950 text-slate-100 font-sans min-h-screen">
+    <nav class="max-w-6xl mx-auto px-4 py-5 flex justify-between items-center border-b border-slate-800">
+      <div class="text-xl font-black tracking-tight">
+        SINERGIA <span class="text-emerald-400 font-semibold">ASESORES</span>
+      </div>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="https://instagram.com" target="_blank" class="text-slate-400 hover:text-emerald-400 transition">Instagram</a>
+        <a href="https://facebook.com" target="_blank" class="text-slate-400 hover:text-emerald-400 transition">Facebook</a>
+      </div>
+    </nav>
+
+    <section class="max-w-6xl mx-auto px-4 py-12 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+      <div>
+        <div class="inline-flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span> Sinergia Asesores • Chile
+        </div>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-4">
+          No pagues de más por tu <span class="text-emerald-400">Plan de Salud.</span>
+        </h1>
+        <p class="text-slate-400 text-base md:text-lg mb-6">
+          Analizamos tu 7% y te mostramos las mejores opciones del mercado en menos de 15 minutos. Sin costo para ti.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#encuesta-2" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-6 py-3 rounded-xl transition">
+            Hacer test de 30 segundos
+          </a>
+          <a href="#equipo-2" class="bg-slate-800 hover:bg-slate-700 text-white font-semibold px-6 py-3 rounded-xl transition">
+            Hablar con un asesor
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl aspect-video flex flex-col items-center justify-center p-6 text-center shadow-2xl">
+        <div class="w-16 h-16 rounded-full bg-emerald-500 text-slate-950 flex items-center justify-center mb-3 shadow-lg shadow-emerald-500/30 cursor-pointer">
+          <svg class="w-7 h-7 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        </div>
+        <p class="font-bold text-white">Mira cómo trabajamos en Sinergia Asesores</p>
+        <span class="text-xs text-slate-400 mt-1">Video explicativo de 45 segundos</span>
+      </div>
+    </section>
+
+    <section id="equipo-2" class="max-w-5xl mx-auto px-4 py-12">
+      <h2 class="text-2xl md:text-3xl font-bold text-center mb-2">Selecciona a tu asesor</h2>
+      <p class="text-slate-400 text-center text-sm mb-10">Elige con quién prefieres conversar directamente por WhatsApp Business</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-slate-900 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-6 transition">
+          <div class="flex items-center gap-4 mb-4">
+            <div class="w-16 h-16 rounded-2xl bg-emerald-500/20 text-emerald-400 font-bold text-xl flex items-center justify-center border border-emerald-500/40">AL</div>
+            <div>
+              <h3 class="text-xl font-bold text-white">Alonso</h3>
+              <span class="text-xs text-emerald-400 font-medium">Sinergia Asesores • Asesor Senior</span>
+            </div>
+          </div>
+          <p class="text-slate-400 text-sm mb-6">Especialista en optimización de excedentes, rebaja de planes vigentes y cobertura ambulatoria.</p>
+          <div class="grid grid-cols-2 gap-3">
+            <button onclick="setForm(2, 'Alonso', '56900000001', 'encuesta-2')" class="bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold py-2.5 rounded-xl transition">
+              Llenar Encuesta
+            </button>
+            <a href="https://wa.me/56900000001" target="_blank" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-sm font-bold py-2.5 rounded-xl text-center transition">
+              WhatsApp Alonso
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-6 transition">
+          <div class="flex items-center gap-4 mb-4">
+            <div class="w-16 h-16 rounded-2xl bg-cyan-500/20 text-cyan-400 font-bold text-xl flex items-center justify-center border border-cyan-500/40">CO</div>
+            <div>
+              <h3 class="text-xl font-bold text-white">Nombre Colega</h3>
+              <span class="text-xs text-cyan-400 font-medium">Sinergia Asesores • Asesor Senior</span>
+            </div>
+          </div>
+          <p class="text-slate-400 text-sm mb-6">Especialista en planes con cargas familiares, maternidad y migración desde Fonasa.</p>
+          <div class="grid grid-cols-2 gap-3">
+            <button onclick="setForm(2, 'Colega', '56900000002', 'encuesta-2')" class="bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold py-2.5 rounded-xl transition">
+              Llenar Encuesta
+            </button>
+            <a href="https://wa.me/56900000002" target="_blank" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-sm font-bold py-2.5 rounded-xl text-center transition">
+              WhatsApp Colega
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="encuesta-2" class="max-w-2xl mx-auto px-4 py-12">
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
+        <h2 class="text-2xl font-bold mb-1">Filtra tu plan ideal</h2>
+        <p class="text-slate-400 text-sm mb-6">Responde estas preguntas y te enviamos las opciones directo a tu WhatsApp.</p>
+
+        <form onsubmit="enviarForm2(event)" class="space-y-4">
+          <div>
+            <label class="block text-xs uppercase tracking-wider text-slate-400 mb-1">Asesor elegido</label>
+            <select id="asesor-2" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-sm text-white">
+              <option value="56900000001|Alonso">Alonso</option>
+              <option value="56900000002|Colega">Nombre Colega</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs uppercase tracking-wider text-slate-400 mb-1">Nombre completo</label>
+            <input type="text" id="nombre-2" required placeholder="Tu nombre" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-sm text-white">
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-slate-400 mb-1">Isapre / Previsión actual</label>
+              <select id="prevision-2" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-sm text-white">
+                <option>Fonasa</option>
+                <option>Colmena</option>
+                <option>Consalud</option>
+                <option>CruzBlanca</option>
+                <option>Banmédica / Vida Tres</option>
+                <option>Nueva Masvida</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-slate-400 mb-1">Renta líquida aprox.</label>
+              <select id="renta-2" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-sm text-white">
+                <option>$800.000 - $1.200.000</option>
+                <option>$1.200.000 - $2.000.000</option>
+                <option>Sobre $2.000.000</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs uppercase tracking-wider text-slate-400 mb-1">Cargas y Objetivo</label>
+            <input type="text" id="detalle-2" required placeholder="Ej: Sin cargas, quiero bajar lo que pago hoy" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-sm text-white">
+          </div>
+
+          <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold py-3.5 rounded-xl transition">
+            Enviar ficha al WhatsApp del Asesor
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="border-t border-slate-800 py-6 text-center text-xs text-slate-500">
+      Sinergia Asesores • Síguenos en <a href="https://instagram.com" class="underline">Instagram</a> y <a href="https://facebook.com" class="underline">Facebook</a>
+    </footer>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- OPCIÓN 3: CERCANO, HUMANO Y MINIMALISTA                   -->
+  <!-- ========================================================= -->
+  <div id="vista-3" class="hidden bg-[#FAF9F6] text-stone-800 font-sans min-h-screen">
+    <header class="max-w-5xl mx-auto px-4 py-6 flex justify-between items-center">
+      <div>
+        <span class="font-serif text-2xl font-bold text-[#1B4332]">Sinergia<span class="text-amber-600">.</span></span>
+        <span class="text-xs uppercase tracking-widest text-stone-500 block -mt-1">Asesores</span>
+      </div>
+      <div class="flex items-center gap-4 text-sm font-medium text-stone-600">
+        <a href="https://instagram.com" target="_blank" class="hover:text-[#1B4332]">Instagram</a>
+        <a href="https://facebook.com" target="_blank" class="hover:text-[#1B4332]">Facebook</a>
+      </div>
+    </header>
+
+    <section class="max-w-4xl mx-auto px-4 pt-6 pb-12 text-center">
+      <h1 class="font-serif text-3xl md:text-5xl font-bold text-[#1B4332] mb-4">
+        Asesoría real en Isapres, explicada en simple.
+      </h1>
+      <p class="text-stone-600 max-w-xl mx-auto text-base md:text-lg mb-8">
+        En <strong>Sinergia Asesores</strong> te ayudamos a elegir o mejorar tu plan de salud sin tecnicismos ni costos ocultos.
+      </p>
+
+      <div class="bg-[#1B4332] text-white rounded-3xl aspect-video max-w-2xl mx-auto flex flex-col items-center justify-center p-6 shadow-lg">
+        <div class="w-14 h-14 rounded-full bg-amber-500 text-stone-900 flex items-center justify-center mb-3 cursor-pointer">
+          <svg class="w-6 h-6 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        </div>
+        <p class="font-medium">Dale play para conocernos</p>
+        <p class="text-xs text-emerald-200 mt-1">¿Quiénes somos y cómo funciona nuestra asesoría?</p>
+      </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto px-4 py-10">
+      <h2 class="font-serif text-2xl md:text-3xl font-bold text-center text-[#1B4332] mb-8">
+        ¿Con quién te gustaría conversar?
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white border border-stone-200 rounded-3xl p-6 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-16 h-16 rounded-full bg-amber-100 text-amber-900 font-serif font-bold text-xl flex items-center justify-center">A</div>
+              <div>
+                <h3 class="font-bold text-lg text-stone-900">Alonso</h3>
+                <p class="text-xs text-stone-500">Sinergia Asesores • Especialista en Salud</p>
+              </div>
+            </div>
+            <p class="text-stone-600 text-sm mb-6">
+              "Mi objetivo es que entiendas exactamente qué estás pagando y logres la mejor cobertura clínica dentro de tu presupuesto."
+            </p>
+          </div>
+          <div class="space-y-2">
+            <a href="https://wa.me/56900000001" target="_blank" class="block w-full bg-[#1B4332] hover:bg-[#143326] text-white text-center font-semibold py-3 rounded-2xl text-sm transition">
+              Escribir al WhatsApp de Alonso
+            </a>
+            <button onclick="setForm(3, 'Alonso', '56900000001', 'encuesta-3')" class="block w-full bg-stone-100 hover:bg-stone-200 text-stone-800 font-medium py-2.5 rounded-2xl text-xs transition">
+              Enviar mis datos primero ↓
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-white border border-stone-200 rounded-3xl p-6 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-900 font-serif font-bold text-xl flex items-center justify-center">C</div>
+              <div>
+                <h3 class="font-bold text-lg text-stone-900">Nombre Colega</h3>
+                <p class="text-xs text-stone-500">Sinergia Asesores • Especialista en Salud</p>
+              </div>
+            </div>
+            <p class="text-stone-600 text-sm mb-6">
+              "Te acompaño paso a paso en la evaluación de tu plan individual o familiar para que tu familia esté siempre protegida."
+            </p>
+          </div>
+          <div class="space-y-2">
+            <a href="https://wa.me/56900000002" target="_blank" class="block w-full bg-[#1B4332] hover:bg-[#143326] text-white text-center font-semibold py-3 rounded-2xl text-sm transition">
+              Escribir al WhatsApp de Colega
+            </a>
+            <button onclick="setForm(3, 'Colega', '56900000002', 'encuesta-3')" class="block w-full bg-stone-100 hover:bg-stone-200 text-stone-800 font-medium py-2.5 rounded-2xl text-xs transition">
+              Enviar mis datos primero ↓
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="encuesta-3" class="max-w-xl mx-auto px-4 py-12">
+      <div class="bg-white border border-stone-200 rounded-3xl p-6 md:p-8 shadow-sm">
+        <h2 class="font-serif text-2xl font-bold text-[#1B4332] mb-2">Cuéntanos qué necesitas</h2>
+        <p class="text-stone-500 text-sm mb-6">Con esto preparamos tu cotización antes de iniciar el chat.</p>
+
+        <form onsubmit="enviarForm3(event)" class="space-y-4">
+          <div>
+            <label class="block text-sm font-medium text-stone-700 mb-1">Asesor</label>
+            <select id="asesor-3" class="w-full border border-stone-300 rounded-2xl p-3 text-sm bg-[#FAF9F6]">
+              <option value="56900000001|Alonso">Alonso</option>
+              <option value="56900000002|Colega">Nombre Colega</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-stone-700 mb-1">Nombre</label>
+            <input type="text" id="nombre-3" required placeholder="Ej: Francisca Muñoz" class="w-full border border-stone-300 rounded-2xl p-3 text-sm">
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-sm font-medium text-stone-700 mb-1">Previsión hoy</label>
+              <input type="text" id="prevision-3" required placeholder="Ej: Fonasa / Colmena" class="w-full border border-stone-300 rounded-2xl p-3 text-sm">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-stone-700 mb-1">N° de cargas</label>
+              <input type="text" id="cargas-3" required placeholder="Ej: 0, 1, 2..." class="w-full border border-stone-300 rounded-2xl p-3 text-sm">
+            </div>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-stone-700 mb-1">Renta aprox. y qué buscas</label>
+            <textarea id="motivo-3" rows="2" required placeholder="Ej: Renta 1.4M, busco bajar el costo de mi plan actual" class="w-full border border-stone-300 rounded-2xl p-3 text-sm"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-stone-950 font-bold py-3.5 rounded-2xl text-sm transition">
+            Enviar y continuar en WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="text-center py-8 text-xs text-stone-500">
+      Sinergia Asesores • <a href="https://instagram.com" class="underline">Instagram</a> • <a href="https://facebook.com" class="underline">Facebook</a>
+    </footer>
+  </div>
+
+  <!-- SCRIPTS DE CONTROL DE PESTAÑAS Y FORMULARIOS -->
+  <script>
+    function cambiarVista(num) {
+      [1, 2, 3].forEach(i => {
+        const vista = document.getElementById(`vista-${i}`);
+        const tab = document.getElementById(`tab-${i}`);
+        if (i === num) {
+          vista.classList.remove('hidden');
+          tab.className = 'px-3 py-1.5 rounded-lg text-xs font-bold transition bg-blue-600 text-white';
+        } else {
+          vista.classList.add('hidden');
+          tab.className = 'px-3 py-1.5 rounded-lg text-xs font-bold transition text-neutral-300 hover:text-white';
+        }
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function setForm(vistaNum, nombre, fono, targetId) {
+      document.getElementById(`asesor-${vistaNum}`).value = `${fono}|${nombre}`;
+      document.getElementById(targetId).scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function enviarForm1(e) {
+      e.preventDefault();
+      const [fono, asesor] = document.getElementById('asesor-1').value.split('|');
+      const n = document.getElementById('nombre-1').value;
+      const p = document.getElementById('prevision-1').value;
+      const r = document.getElementById('renta-1').value;
+      const c = document.getElementById('cargas-1').value;
+      const o = document.getElementById('objetivo-1').value;
+      const msg = `Hola ${asesor}, completé mi evaluación en Sinergia Asesores:%0A- *Nombre:* ${n}%0A- *Previsión:* ${p}%0A- *Renta:* ${r}%0A- *Cargas:* ${c}%0A- *Objetivo:* ${o}`;
+      window.open(`https://wa.me/${fono}?text=${msg}`, '_blank');
+    }
+
+    function enviarForm2(e) {
+      e.preventDefault();
+      const [fono, asesor] = document.getElementById('asesor-2').value.split('|');
+      const n = document.getElementById('nombre-2').value;
+      const p = document.getElementById('prevision-2').value;
+      const r = document.getElementById('renta-2').value;
+      const d = document.getElementById('detalle-2').value;
+      const msg = `Hola ${asesor}, te envío mis datos desde Sinergia Asesores:%0A*Nombre:* ${n}%0A*Previsión:* ${p}%0A*Renta:* ${r}%0A*Detalle:* ${d}`;
+      window.open(`https://wa.me/${fono}?text=${msg}`, '_blank');
+    }
+
+    function enviarForm3(e) {
+      e.preventDefault();
+      const [fono, asesor] = document.getElementById('asesor-3').value.split('|');
+      const n = document.getElementById('nombre-3').value;
+      const p = document.getElementById('prevision-3').value;
+      const c = document.getElementById('cargas-3').value;
+      const m = document.getElementById('motivo-3').value;
+      const msg = `Hola ${asesor}, te dejo mis datos desde Sinergia Asesores:%0A*Nombre:* ${n}%0A*Previsión:* ${p}%0A*Cargas:* ${c}%0A*Consulta:* ${m}`;
+      window.open(`https://wa.me/${fono}?text=${msg}`, '_blank');
+    }
+  </script>
+</body>
+</html>
